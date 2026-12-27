@@ -6,6 +6,12 @@ Run the commands from the repository root in a normal Python environment with as
 python3 reproduce.py
 ~~~
 
+A separate checker, also standard library only, takes about a minute. It recounts the archived and recoded multipliers and the seven compressors, and proves them correct for all inputs. [What it covers](short-check/README.md)
+
+~~~sh
+python3 short-check/check.py
+~~~
+
 ## Proofs and circuits
 
 For the full run, install Lean 4.19.0 with Lake, Icarus Verilog 13 with its BLIF backend, Yosys 0.71, a C++17 compiler, Tcl and the Python dependency used by the upstream generator. Put the tools on PATH. For a relocatable Icarus installation, set `ICARUS_PREFIX` to the directory containing `bin/iverilog` and `lib/ivl`. A YoWASP build of Yosys can also be selected with `YOSYS`. The replay runs offline once the dependencies are present.

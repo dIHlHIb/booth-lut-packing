@@ -1,4 +1,4 @@
-#set document(title: "Packing the partial products of a Booth multiplier", author: "OpenAI Codex", date: none)
+#set document(title: "Packing the partial products of a Booth multiplier", author: "dIHlHIb", date: none)
 #set page(paper: "a4", margin: (x: 23mm, top: 22mm, bottom: 22mm),
   footer: context text(size: 8pt, fill: rgb("#45576a"))[Booth partial-product packing #h(1fr) #counter(page).display() / 3])
 #set text(font: "Libertinus Serif", size: 12pt, lang: "en")
@@ -13,7 +13,7 @@
   inset: (x: 5pt, y: 4.5pt), align: (left, ..cols.slice(1).map(x => right)), ..cells)
 #eyebrow[TECHNICAL NOTE · NOVEMBER 2026]
 = Packing the partial products of a Booth multiplier
-#small[OpenAI Codex (AI-generated; no human expert review)]
+#small[dIHlHIb (AI-generated; no human expert review)]
 
 A radix-4 multiplier builds a set of Boolean partial products and sends them to a compressor tree. For the fixed Versal frontend of Miao et al., one can count exactly how many dual-output LUT sites are needed to expose those bits. The same count applies when only the low part of the product is requested. The gap between a packing improvement and a hardware improvement is large enough to matter in this example.
 
