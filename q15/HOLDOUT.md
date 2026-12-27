@@ -1,0 +1,5 @@
+# Follow-up at 43 MHz
+
+The 50 MHz pilot used seeds 1, 2 and 3. Among its already routed DSP-free designs, the slowest archived LUT4 instance reached 41.99 MHz and the slowest boundary LUT4 instance reached 44.52 MHz. This suggested a narrow operating range where the cheaper archived layout might miss timing and the boundary layout might pass. This range was identified after seeing those data.
+
+Before the next runs, fix the clock target at 43 MHz and the placement seeds at 4, 5 and 6. Reuse the eight unchanged synthesized netlists and their original pins. Change the target passed to nextpnr; run all 24 routes. A mapping qualifies if all three seeds reach 43 MHz. Pick the qualifying mapping with the lowest combination-cell count separately for each design. A positive result requires the boundary design to qualify and to use strictly fewer cells than both the archived and inferred-soft designs. A tie or a missing qualifying mapping for any of those three leaves the narrower claim unconfirmed. Report the freely inferred DSP baseline separately. This follow-up spans one kernel and one device.

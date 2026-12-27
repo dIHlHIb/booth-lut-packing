@@ -1,0 +1,114 @@
+{
+  "Bmult10x10/Bmult10x10_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult10x10/RTL_generated/Bmult10x10_bitheap_gen.sv",
+    "sha256": "22a2963f0952ba9396fa0a0cfee599370bc6f25cef8adcf322226f3028e96cc2"
+  },
+  "Bmult10x10/Bmult10x10_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult10x10/xdc_generated/Bmult10x10_bitheap_gen.xdc",
+    "sha256": "7a0e5bb871abb9b6260e609e0011f3428cf89e3ec6e06a29ca8958f5c48c5ab0"
+  },
+  "Bmult12x12/Bmult12x12_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult12x12/RTL_generated/Bmult12x12_bitheap_gen.sv",
+    "sha256": "731e71a5d08807878e6879de28a10f9ecd1d507248cc5ada50dc38f63c569a50"
+  },
+  "Bmult12x12/Bmult12x12_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult12x12/xdc_generated/Bmult12x12_bitheap_gen.xdc",
+    "sha256": "40c9966e57b8f9baa2d2b908fb5193612a1976a74b7c0d4c0966c29d9de90892"
+  },
+  "Bmult14x14/Bmult14x14_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult14x14/RTL_generated/Bmult14x14_bitheap_gen.sv",
+    "sha256": "981a1671c0effdfd35f0649968cf2231955b2fdf1acc03083b317b8cc55f93a3"
+  },
+  "Bmult14x14/Bmult14x14_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult14x14/xdc_generated/Bmult14x14_bitheap_gen.xdc",
+    "sha256": "df9754c495894f9f21e945f8991f41f5ce806f1bb67d93e045859f3bda5265cc"
+  },
+  "Bmult16x16/Bmult16x16_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult16x16/RTL_generated/Bmult16x16_bitheap_gen.sv",
+    "sha256": "fec46043f3d614852d9f99960a057652770ab64640155a3606637fb3ec51da1b"
+  },
+  "Bmult16x16/Bmult16x16_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult16x16/xdc_generated/Bmult16x16_bitheap_gen.xdc",
+    "sha256": "08ae35e2c21836b16cc431dac81c6adf265320288d161daf1919e72fb389b532"
+  },
+  "Bmult18x18/Bmult18x18_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult18x18/RTL_generated/Bmult18x18_bitheap_gen.sv",
+    "sha256": "83f96bf0ba23a5501a2d0f3c797dc61cfb801b46e3a55060f7397d3da562384e"
+  },
+  "Bmult18x18/Bmult18x18_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult18x18/xdc_generated/Bmult18x18_bitheap_gen.xdc",
+    "sha256": "14e1e20762a9ba3fb41818f5ef7aa1efc4e6c43828927fb121cd3cc6c60e4509"
+  },
+  "Bmult20x20/Bmult20x20_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult20x20/RTL_generated/Bmult20x20_bitheap_gen.sv",
+    "sha256": "88830dcdd98181e93ce4c28b858a8e52476d8af5802902dfcaca04933a914058"
+  },
+  "Bmult20x20/Bmult20x20_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult20x20/xdc_generated/Bmult20x20_bitheap_gen.xdc",
+    "sha256": "0e75dc2d3a3fad474ed2ea23a5d68ca67d5070e46e698b06f4208c9e4a64bb83"
+  },
+  "Bmult22x22/Bmult22x22_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult22x22/RTL_generated/Bmult22x22_bitheap_gen.sv",
+    "sha256": "aa36739f62b65708a8c08b22de4e76f2fde59f1f141c3af7582f7a55863f539e"
+  },
+  "Bmult22x22/Bmult22x22_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult22x22/xdc_generated/Bmult22x22_bitheap_gen.xdc",
+    "sha256": "2ce6808c1fdd5ce82c18b6cc3d406446a1e9c918b4e9c078954882c4688e6456"
+  },
+  "Bmult24x24/Bmult24x24_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult24x24/RTL_generated/Bmult24x24_bitheap_gen.sv",
+    "sha256": "ac6f5e29b6c440932fd4d590ec288734d7484f0c4c749e32f38244fb3c9fe097"
+  },
+  "Bmult24x24/Bmult24x24_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult24x24/xdc_generated/Bmult24x24_bitheap_gen.xdc",
+    "sha256": "f03e09f67328b606b7f37befeafdb8470b0a0dfe03e2c28bc49ee24937887798"
+  },
+  "Bmult26x26/Bmult26x26_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult26x26/RTL_generated/Bmult26x26_bitheap_gen.sv",
+    "sha256": "9f82f8066ecdebfb3135ebf36afc9ad34d6958893f53a1dc0165cdab111b51cd"
+  },
+  "Bmult26x26/Bmult26x26_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult26x26/xdc_generated/Bmult26x26_bitheap_gen.xdc",
+    "sha256": "eba7f72b226bf50e2c53c73a1549421ca5c3b0c097d643da05adee1fbc5321b3"
+  },
+  "Bmult28x28/Bmult28x28_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult28x28/RTL_generated/Bmult28x28_bitheap_gen.sv",
+    "sha256": "b0c997326a6c0bb72b8914e1df57c0bf324f9da5496c5300dccf577f5ab7c20f"
+  },
+  "Bmult28x28/Bmult28x28_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult28x28/xdc_generated/Bmult28x28_bitheap_gen.xdc",
+    "sha256": "6772de6000b4e1a595783904162b116059b3dae1c5a7d62c241552d8943ae583"
+  },
+  "Bmult30x30/Bmult30x30_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult30x30/RTL_generated/Bmult30x30_bitheap_gen.sv",
+    "sha256": "6ea965dd67b51a4d4182582ccf2bb700c5a3626ff1faa791386320f8150a1657"
+  },
+  "Bmult30x30/Bmult30x30_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult30x30/xdc_generated/Bmult30x30_bitheap_gen.xdc",
+    "sha256": "2ff12bfbfbe084da1485c0c3605231674eb44678315cca5b7adbafcbee787e6c"
+  },
+  "Bmult32x32/Bmult32x32_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult32x32/RTL_generated/Bmult32x32_bitheap_gen.sv",
+    "sha256": "33158f5460d9adc40b21a3ac7d8820d56b5285cf562257f35a12fb5bdd9db29f"
+  },
+  "Bmult32x32/Bmult32x32_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult32x32/xdc_generated/Bmult32x32_bitheap_gen.xdc",
+    "sha256": "5fefb8cce7ebb16e852519d69d370e1fd69fcfb2ce649dd54ccbe9b3b01f4c8a"
+  },
+  "Bmult6x6/Bmult6x6_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult6x6/RTL_generated/Bmult6x6_bitheap_gen.sv",
+    "sha256": "e05ae2b983b56ba116e67b955f726d1b8552a1a6a91512eca8acb2c2e40a2213"
+  },
+  "Bmult6x6/Bmult6x6_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult6x6/xdc_generated/Bmult6x6_bitheap_gen.xdc",
+    "sha256": "f1437b97902914ae486ccf0017487506961a6ed13f07bd8013c165b2c679228b"
+  },
+  "Bmult8x8/Bmult8x8_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult8x8/RTL_generated/Bmult8x8_bitheap_gen.sv",
+    "sha256": "9ddc32867187c8ab40e18a1a18be801b57569f1c25e147ec57a6c3646ebe89e6"
+  },
+  "Bmult8x8/Bmult8x8_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult8x8/xdc_generated/Bmult8x8_bitheap_gen.xdc",
+    "sha256": "907a5e81364f63818d49c16336e0bc6027e2eec366d7315fcd10c389309f920c"
+  }
+}

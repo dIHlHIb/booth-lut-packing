@@ -1,0 +1,218 @@
+[
+  {
+    "mode": "default",
+    "variant": "archived",
+    "seed": 4,
+    "comb": 1145,
+    "ff": 135,
+    "dsp": 0,
+    "fmax_MHz": 55.82537841796875
+  },
+  {
+    "mode": "default",
+    "variant": "archived",
+    "seed": 5,
+    "comb": 1145,
+    "ff": 135,
+    "dsp": 0,
+    "fmax_MHz": 58.2818489074707
+  },
+  {
+    "mode": "default",
+    "variant": "archived",
+    "seed": 6,
+    "comb": 1145,
+    "ff": 135,
+    "dsp": 0,
+    "fmax_MHz": 58.159820556640625
+  },
+  {
+    "mode": "default",
+    "variant": "boundary",
+    "seed": 4,
+    "comb": 1016,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 58.30223846435547
+  },
+  {
+    "mode": "default",
+    "variant": "boundary",
+    "seed": 5,
+    "comb": 1016,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 59.06674575805664
+  },
+  {
+    "mode": "default",
+    "variant": "boundary",
+    "seed": 6,
+    "comb": 1016,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 58.41462707519531
+  },
+  {
+    "mode": "default",
+    "variant": "inferred_soft",
+    "seed": 4,
+    "comb": 1540,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 81.08985137939453
+  },
+  {
+    "mode": "default",
+    "variant": "inferred_soft",
+    "seed": 5,
+    "comb": 1540,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 82.12203216552734
+  },
+  {
+    "mode": "default",
+    "variant": "inferred_soft",
+    "seed": 6,
+    "comb": 1540,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 82.35197448730469
+  },
+  {
+    "mode": "default",
+    "variant": "inferred_auto",
+    "seed": 4,
+    "comb": 135,
+    "ff": 134,
+    "dsp": 1,
+    "fmax_MHz": 140.15415954589844
+  },
+  {
+    "mode": "default",
+    "variant": "inferred_auto",
+    "seed": 5,
+    "comb": 135,
+    "ff": 134,
+    "dsp": 1,
+    "fmax_MHz": 138.35086059570312
+  },
+  {
+    "mode": "default",
+    "variant": "inferred_auto",
+    "seed": 6,
+    "comb": 135,
+    "ff": 134,
+    "dsp": 1,
+    "fmax_MHz": 141.36273193359375
+  },
+  {
+    "mode": "lut4",
+    "variant": "archived",
+    "seed": 4,
+    "comb": 867,
+    "ff": 135,
+    "dsp": 0,
+    "fmax_MHz": 44.56725311279297
+  },
+  {
+    "mode": "lut4",
+    "variant": "archived",
+    "seed": 5,
+    "comb": 867,
+    "ff": 135,
+    "dsp": 0,
+    "fmax_MHz": 43.1406364440918
+  },
+  {
+    "mode": "lut4",
+    "variant": "archived",
+    "seed": 6,
+    "comb": 867,
+    "ff": 135,
+    "dsp": 0,
+    "fmax_MHz": 45.96644592285156
+  },
+  {
+    "mode": "lut4",
+    "variant": "boundary",
+    "seed": 4,
+    "comb": 875,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 47.61450958251953
+  },
+  {
+    "mode": "lut4",
+    "variant": "boundary",
+    "seed": 5,
+    "comb": 875,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 47.198753356933594
+  },
+  {
+    "mode": "lut4",
+    "variant": "boundary",
+    "seed": 6,
+    "comb": 875,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 45.17119598388672
+  },
+  {
+    "mode": "lut4",
+    "variant": "inferred_soft",
+    "seed": 4,
+    "comb": 897,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 87.2143783569336
+  },
+  {
+    "mode": "lut4",
+    "variant": "inferred_soft",
+    "seed": 5,
+    "comb": 897,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 85.92542266845703
+  },
+  {
+    "mode": "lut4",
+    "variant": "inferred_soft",
+    "seed": 6,
+    "comb": 897,
+    "ff": 134,
+    "dsp": 0,
+    "fmax_MHz": 83.6820068359375
+  },
+  {
+    "mode": "lut4",
+    "variant": "inferred_auto",
+    "seed": 4,
+    "comb": 135,
+    "ff": 134,
+    "dsp": 1,
+    "fmax_MHz": 140.15415954589844
+  },
+  {
+    "mode": "lut4",
+    "variant": "inferred_auto",
+    "seed": 5,
+    "comb": 135,
+    "ff": 134,
+    "dsp": 1,
+    "fmax_MHz": 138.35086059570312
+  },
+  {
+    "mode": "lut4",
+    "variant": "inferred_auto",
+    "seed": 6,
+    "comb": 135,
+    "ff": 134,
+    "dsp": 1,
+    "fmax_MHz": 141.36273193359375
+  }
+]

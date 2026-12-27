@@ -1,0 +1,7 @@
+name = "boothPacking"
+version = "0.1.0"
+defaultTargets = ["BoothPackingProof"]
+
+[[lean_lib]]
+name = "BoothPackingProof"
+roots = ["BoothPins", "Truncation", "AllWidths", "Boolean", "Savings", "Boundary", "Saturation", "PanelData", "Panel", "Packing"]

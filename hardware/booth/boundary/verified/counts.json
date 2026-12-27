@@ -1,0 +1,26 @@
+[
+  {
+    "width": 8,
+    "frontend": 19,
+    "compression": 26,
+    "model": 45,
+    "lookahead8": 5,
+    "vectors": 65536
+  },
+  {
+    "width": 16,
+    "frontend": 69,
+    "compression": 98,
+    "model": 167,
+    "lookahead8": 13,
+    "vectors": 3273
+  },
+  {
+    "width": 32,
+    "frontend": 265,
+    "compression": 364,
+    "model": 629,
+    "lookahead8": 53,
+    "vectors": 6537
+  }
+]

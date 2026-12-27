@@ -1,0 +1,86 @@
+[
+  {
+    "width": 6,
+    "functions": 23,
+    "sites": 12,
+    "port_lower": 12
+  },
+  {
+    "width": 8,
+    "functions": 38,
+    "sites": 19,
+    "port_lower": 19
+  },
+  {
+    "width": 10,
+    "functions": 57,
+    "sites": 29,
+    "port_lower": 29
+  },
+  {
+    "width": 12,
+    "functions": 80,
+    "sites": 40,
+    "port_lower": 40
+  },
+  {
+    "width": 14,
+    "functions": 107,
+    "sites": 54,
+    "port_lower": 54
+  },
+  {
+    "width": 16,
+    "functions": 138,
+    "sites": 69,
+    "port_lower": 69
+  },
+  {
+    "width": 18,
+    "functions": 173,
+    "sites": 87,
+    "port_lower": 87
+  },
+  {
+    "width": 20,
+    "functions": 212,
+    "sites": 106,
+    "port_lower": 106
+  },
+  {
+    "width": 22,
+    "functions": 255,
+    "sites": 128,
+    "port_lower": 128
+  },
+  {
+    "width": 24,
+    "functions": 302,
+    "sites": 151,
+    "port_lower": 151
+  },
+  {
+    "width": 26,
+    "functions": 353,
+    "sites": 177,
+    "port_lower": 177
+  },
+  {
+    "width": 28,
+    "functions": 408,
+    "sites": 204,
+    "port_lower": 204
+  },
+  {
+    "width": 30,
+    "functions": 467,
+    "sites": 234,
+    "port_lower": 234
+  },
+  {
+    "width": 32,
+    "functions": 530,
+    "sites": 265,
+    "port_lower": 265
+  }
+]

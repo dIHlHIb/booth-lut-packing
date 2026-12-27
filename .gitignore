@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.lake/
+.venv/
+.DS_Store
+lean/lake-manifest.json

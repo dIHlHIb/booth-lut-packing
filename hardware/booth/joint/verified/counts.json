@@ -1,0 +1,35 @@
+[
+  {
+    "width": 8,
+    "original": 50,
+    "frontend": 18,
+    "compression": 30,
+    "complete": 48,
+    "lookahead_before": 5,
+    "lookahead_after": 5,
+    "vectors": 65536,
+    "stages": 1
+  },
+  {
+    "width": 16,
+    "original": 176,
+    "frontend": 68,
+    "compression": 102,
+    "complete": 170,
+    "lookahead_before": 14,
+    "lookahead_after": 13,
+    "vectors": 3273,
+    "stages": 1
+  },
+  {
+    "width": 32,
+    "original": 651,
+    "frontend": 264,
+    "compression": 368,
+    "complete": 632,
+    "lookahead_before": 63,
+    "lookahead_after": 53,
+    "vectors": 6537,
+    "stages": 3
+  }
+]

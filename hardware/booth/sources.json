@@ -1,0 +1,74 @@
+{
+  "original/Bmult8x8/Bmult8x8.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult8x8/RTL_generated/Bmult8x8.sv",
+    "sha256": "4ab2a5a19485d87ecc4602c0c76e974b0d1eb26daa4aac1983131178b3a9de05"
+  },
+  "original/Bmult8x8/Bmult8x8_bitheap_cmp.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult8x8/RTL_generated/Bmult8x8_bitheap_cmp.sv",
+    "sha256": "18a0af7ea8d27cdbca0e4a98ddb9c3ec33b35ae6ffc54af00ce7e66277d37707"
+  },
+  "original/Bmult8x8/Bmult8x8_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult8x8/RTL_generated/Bmult8x8_bitheap_gen.sv",
+    "sha256": "9ddc32867187c8ab40e18a1a18be801b57569f1c25e147ec57a6c3646ebe89e6"
+  },
+  "original/Bmult8x8/Bmult8x8_bitheap_cmp.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult8x8/xdc_generated/Bmult8x8_bitheap_cmp.xdc",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "original/Bmult8x8/Bmult8x8_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult8x8/xdc_generated/Bmult8x8_bitheap_gen.xdc",
+    "sha256": "907a5e81364f63818d49c16336e0bc6027e2eec366d7315fcd10c389309f920c"
+  },
+  "original/Bmult16x16/Bmult16x16.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult16x16/RTL_generated/Bmult16x16.sv",
+    "sha256": "c960a45aeada749dab1bd5bfa2d3d4ad7f6432806aca644802829eaa43d60185"
+  },
+  "original/Bmult16x16/Bmult16x16_bitheap_cmp.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult16x16/RTL_generated/Bmult16x16_bitheap_cmp.sv",
+    "sha256": "56ce97c3e22b67907cf6ee9509e885c21a484d5774e9164b2689fbfc5280b7ed"
+  },
+  "original/Bmult16x16/Bmult16x16_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult16x16/RTL_generated/Bmult16x16_bitheap_gen.sv",
+    "sha256": "fec46043f3d614852d9f99960a057652770ab64640155a3606637fb3ec51da1b"
+  },
+  "original/Bmult16x16/Bmult16x16_bitheap_cmp.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult16x16/xdc_generated/Bmult16x16_bitheap_cmp.xdc",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "original/Bmult16x16/Bmult16x16_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult16x16/xdc_generated/Bmult16x16_bitheap_gen.xdc",
+    "sha256": "08ae35e2c21836b16cc431dac81c6adf265320288d161daf1919e72fb389b532"
+  },
+  "original/Bmult32x32/Bmult32x32.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult32x32/RTL_generated/Bmult32x32.sv",
+    "sha256": "fb52d34f9e102714893cbc5585a48a929498c27bb018d479f0232486ab969cad"
+  },
+  "original/Bmult32x32/Bmult32x32_bitheap_cmp.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult32x32/RTL_generated/Bmult32x32_bitheap_cmp.sv",
+    "sha256": "a850fd17061a0c129f8ba235a10ef5c358559ab65600a7ff065bf37b7a806022"
+  },
+  "original/Bmult32x32/Bmult32x32_bitheap_gen.sv": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult32x32/RTL_generated/Bmult32x32_bitheap_gen.sv",
+    "sha256": "33158f5460d9adc40b21a3ac7d8820d56b5285cf562257f35a12fb5bdd9db29f"
+  },
+  "original/Bmult32x32/Bmult32x32_bitheap_cmp.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult32x32/xdc_generated/Bmult32x32_bitheap_cmp.xdc",
+    "sha256": "4fcd2f2456f896848d76d8d3a9b46125c21e6f7161f3593669129f73a6210bc9"
+  },
+  "original/Bmult32x32/Bmult32x32_bitheap_gen.xdc": {
+    "path": "versal_arith/ARITH2026_Evaluation_Examples/Bmult32x32/xdc_generated/Bmult32x32_bitheap_gen.xdc",
+    "sha256": "5fefb8cce7ebb16e852519d69d370e1fd69fcfb2ce649dd54ccbe9b3b01f4c8a"
+  },
+  "public-unisim/LUT3.v": {
+    "url": "https://raw.githubusercontent.com/Xilinx/XilinxUnisimLibrary/1c8e05fd1e9a79ceb8b996a0996674122eed086f/verilog/src/unisims/LUT3.v",
+    "sha256": "86711b745e4b5a71bf71eb6ab2747a2467da354949b45c7c5e4851dab5f6ed96"
+  },
+  "public-unisim/LUT5.v": {
+    "url": "https://raw.githubusercontent.com/Xilinx/XilinxUnisimLibrary/1c8e05fd1e9a79ceb8b996a0996674122eed086f/verilog/src/unisims/LUT5.v",
+    "sha256": "5eb071b18bcc3d48cefccd19c42dc1f7db6087272480c3e6015921f4bfec9ead"
+  },
+  "public-unisim/LUT6_2.v": {
+    "url": "https://raw.githubusercontent.com/Xilinx/XilinxUnisimLibrary/1c8e05fd1e9a79ceb8b996a0996674122eed086f/verilog/src/unisims/LUT6_2.v",
+    "sha256": "d4927b9fa9299db1332257c215c48fad31954dbab189d2bd2aa098571d65f945"
+  }
+}
